@@ -1,0 +1,7 @@
+[Defines]
+  DEC_SPECIFICATION              = 0x00010005
+  PACKAGE_NAME                   = EdkMemMap
+  PACKAGE_GUID                   = 12345678-abcd-1234-abcd-1234567890ab
+  PACKAGE_VERSION                = 0.1
+
+[Includes]

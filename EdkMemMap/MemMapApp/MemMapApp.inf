@@ -1,0 +1,21 @@
+[Defines]
+  INF_VERSION                    = 0x00010005
+  BASE_NAME                      = MemMapApp
+  FILE_GUID                      = 55aa55aa-1234-5678-1234-55aa55aa55aa
+  MODULE_TYPE                    = UEFI_APPLICATION
+  VERSION_STRING                 = 1.0
+  ENTRY_POINT                    = UefiMain
+
+[Sources]
+  MemMapApp.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  EdkMemMap/EdkMemMap.dec
+
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiLib
+  MemoryAllocationLib
+  UefiBootServicesTableLib
+  BaseLib
